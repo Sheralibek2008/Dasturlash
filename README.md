@@ -1,1 +1,13 @@
 # Dasturlash
+- hafta1
+- hafta2
+- hafta3
+- hafta4
+- hafta5
+- hafta6
+- hafta7
+- hafta8
+- hafta9
+- hafta10
+- hafta11
+- hafta12
